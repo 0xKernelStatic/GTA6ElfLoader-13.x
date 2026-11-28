@@ -1,0 +1,11 @@
+.{
+    .name = .gta6_loader_zig,
+    .version = "0.1.0",
+    .fingerprint = 0x636b55e4dda01546,
+    .minimum_zig_version = "0.17.0",
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+}
